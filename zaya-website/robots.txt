@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /pt/conta/
+Disallow: /en/account/
+Disallow: /admin/
+Disallow: /checkout/
+
+Sitemap: https://zaya.pt/sitemap.xml
